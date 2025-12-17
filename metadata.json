@@ -1,0 +1,7 @@
+{
+  "name": "SuryaCalc Indonesia",
+  "description": "A professional Solar PV potential prediction tool for Indonesia using 10-year historical irradiation data and Gemini AI physics simulation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
